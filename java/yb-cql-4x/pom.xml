@@ -32,13 +32,13 @@
     <dependency>
       <groupId>org.json</groupId>
       <artifactId>json</artifactId>
-      <version>20180130</version>
+      <version>20260719</version>
       <scope>test</scope>
     </dependency>
       <dependency>
         <groupId>org.apache.spark</groupId>
         <artifactId>spark-core_2.12</artifactId>
-        <version>3.3.1</version>
+        <version>3.5.8</version>
       </dependency>
       <dependency>
         <groupId>org.apache.spark</groupId>
@@ -66,7 +66,7 @@
     <dependency>
       <groupId>ch.qos.logback</groupId>
       <artifactId>logback-classic</artifactId>
-      <version>1.2.10</version>
+      <version>1.2.13</version>
     </dependency>
       <dependency>
         <groupId>com.google.guava</groupId>
